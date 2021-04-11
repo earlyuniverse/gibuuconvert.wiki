@@ -28,4 +28,6 @@ filled with tau events (in the format described above). If the FinalEvents.dat f
 
 particles.csv  contains the remaining particle events **without** the neutral pions decayed to two photons. The file decayedparticles.csv contains the same particles but with the neutral pions decayed. 
 
+This is the first of two parts of GiBUU --> HepMC conversion. 
+
 These csv files can then be handled by ....
