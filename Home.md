@@ -1,3 +1,24 @@
-These codes convert GiBUU output (FinalEvents.dat) to hepmc format. 
+These codes convert GiBUU output (FinalEvents.dat) to HepMC format. 
 
-The file convertanddecay_sections.py converts FinalEvents.dat to 3 files: taus.csv, particles.csv and decayedparticles.csv
+The file convertanddecay_sections.py converts FinalEvents.dat to 3 files: taus.csv, particles.csv and decayedparticles.csv. 
+
+The csv files have 6 columns. Take for example the decayedparticles.csv file: 
+
+* "run_event" in the form "n_m" n denotes the "number of runs" and "m" denotes the number of events per run. The total cross section
+is found by summing  perweight  of a single particle per event and dividing by the number of runs. Increasing the number
+of run allows the user to gain statistics. 
+
+* "pdgid" PDG ID of the particle
+
+* "E" energy of particle
+
+* "px", "py", "pz"  momenta in the x, y and z direction
+
+* "Enu" energy of incoming neutrino
+
+* "xsec" cross section in units of 10^-38 cm^2
+
+
+* "weight" is the perweight value outputted by GiBUU
+
+If the FinalEvents.dat contains a tau neutrino/anti-neutrino CC interaction the taus.csv contains 
