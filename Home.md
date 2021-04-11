@@ -6,7 +6,7 @@ converts FinalEvents.dat to 3 files: taus.csv, particles.csv, decayedparticles.c
 
 The csv files have 6 columns. 
 
-* "run_event" in the form "n_m" n denotes the "number of runs" and "m" denotes the number of events per run. The total cross section
+* "run_event" in the form "n_m" where **n** denotes the "number of runs" and **m** denotes the number of events per run. The total cross section
 is found by summing  perweight  of a single particle per event and dividing by the number of runs. Increasing the number
 of run allows the user to gain statistics. 
 
