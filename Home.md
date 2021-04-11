@@ -2,7 +2,7 @@ These codes convert GiBUU output (FinalEvents.dat) to HepMC format.
 
 ``` python3 convertanddecay_sections.py FinalEvents.dat ```
 
-converts FinalEvents.dat to 3 files: ## taus.csv, particles.csv and decayedparticles.csv. 
+converts FinalEvents.dat to 3 files: **taus.csv, particles.csv, decayedparticles.csv **
 
 The csv files have 6 columns. 
 
