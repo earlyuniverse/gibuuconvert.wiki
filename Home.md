@@ -2,7 +2,7 @@ These codes convert GiBUU output (FinalEvents.dat) to HepMC format.
 
 ``` python3 convertanddecay_sections.py FinalEvents.dat ```
 
-converts FinalEvents.dat to 3 files: **taus.csv, particles.csv, decayedparticles.csv **
+converts FinalEvents.dat to 3 files: taus.csv, particles.csv, decayedparticles.csv 
 
 The csv files have 6 columns. 
 
@@ -24,6 +24,8 @@ of run allows the user to gain statistics.
 * "weight" is the perweight value outputted by GiBUU
 
 If the FinalEvents.dat contains a tau neutrino/anti-neutrino CC interaction (i.e. a tau lepton in the final state) the taus.csv will be 
-filled with tau events (in the format described above). The particles.csv file contains the remaining particle events **without** the neutral pions decayed to two photons. The file decayedparticles.csv contains the same particles but with the neutral pions decayed. 
+filled with tau events (in the format described above). If the FinalEvents.dat file did not contain a tau event, taus.csv will be an empty file.
+
+particles.csv  contains the remaining particle events **without** the neutral pions decayed to two photons. The file decayedparticles.csv contains the same particles but with the neutral pions decayed. 
 
 These csv files can then be handled by ....
