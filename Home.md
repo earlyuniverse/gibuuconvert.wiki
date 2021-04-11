@@ -23,4 +23,5 @@ of run allows the user to gain statistics.
 
 * "weight" is the perweight value outputted by GiBUU
 
-If the FinalEvents.dat contains a tau neutrino/anti-neutrino CC interaction the taus.csv contains 
+If the FinalEvents.dat contains a tau neutrino/anti-neutrino CC interaction (i.e. a tau lepton in the final state) the taus.csv will be 
+filled with tau events (in the format described above). The particles.csv file contains the remaining particle events **without** the neutral pions decayed to two photons. 
