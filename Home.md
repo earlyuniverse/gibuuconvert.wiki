@@ -1,4 +1,5 @@
-These codes convert GiBUU output (FinalEvents.dat) to HepMC format. 
+These codes convert GiBUU output (FinalEvents.dat) to HepMC format. In the first stage we convert the FinalEvents.dat to 
+csv files. These csv files are then converted to HepMC format. 
 
 ``` python3 convertanddecay_sections.py FinalEvents.dat ```
 
